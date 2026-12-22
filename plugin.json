@@ -1,0 +1,16 @@
+{
+  "name": "Decky Add-Dict",
+  "author": "gtoast",
+  "flags": [],
+  "api_version": 1,
+  "publish": {
+    "tags": [
+      "keyboard",
+      "dictation",
+      "voice",
+      "accessibility"
+    ],
+    "description": "Add dictation to the Steam Deck keyboard — fast, local, offline speech-to-text right inside the on-screen keyboard for SteamOS and Bazzite.",
+    "image": "https://raw.githubusercontent.com/gtoast/decky-add-dict/main/assets/banner.png"
+  }
+}
